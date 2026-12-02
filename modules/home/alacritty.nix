@@ -1,0 +1,28 @@
+{
+  programs.alacritty = {
+    enable = true;
+
+    theme = "andromeda";
+
+    settings = {
+      font = {
+        normal.family = "Adwaita Mono";
+        size = 11;
+      };
+
+      window = {
+        padding = { x = 10; y = 10; };
+        decorations = "Full";
+      };
+
+      scrolling.history = 10000;
+
+      cursor.style.shape = "Beam";
+    };
+  };
+
+  xdg.terminal-exec = {
+    enable = true;
+    settings.default = [ "Alacritty.desktop" ];
+  };
+}

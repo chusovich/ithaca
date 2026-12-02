@@ -6,6 +6,11 @@
     # or inputs.zen-browser.homeModules.twilight
     # or inputs.zen-browser.homeModules.twilight-official
     ./modules/home/helixnotes.nix
+    ./modules/home/alacritty.nix
+    ./modules/home/opencode.nix
+    ./modules/home/helix.nix
+    ./modules/home/yazi.nix
+    ./modules/home/zellij.nix
   ];
 
   programs.zen-browser.enable = true;
@@ -25,30 +30,11 @@
     kicad
     obsidian
     helixnotes
+    bottom
+    adguardian
+    adwaita-fonts
+    mcp-nixos
   ];
 
-  # Helix
-  programs.helix = {
-    enable = true;
-
-    settings = {
-      theme = "onedark";
-
-      keys.insert = {
-        "j" = {
-          "k" = "normal_mode";
-        };
-      };
-    };
-  };
-
-  # This value determines the home Manager release that your
-  # configuration is compatible with. This helps avoid breakage
-  # when a new home Manager release introduces backwards
-  # incompatible changes.
-  #
-  # You can update home Manager without changing this value. See
-  # the home Manager release notes for a list of state version
-  # changes in each release.
   home.stateVersion = "25.05";
 }
