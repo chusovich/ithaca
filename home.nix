@@ -11,9 +11,12 @@
     ./modules/home/helix.nix
     ./modules/home/yazi.nix
     ./modules/home/zellij.nix
+    ./modules/home/adguardian.nix
+    ./modules/home/rbw.nix
   ];
 
   programs.zen-browser.enable = true;
+  programs.bash.enable = true;
 
   # Set home directory and username
   home.username = "calebh";
@@ -31,7 +34,6 @@
     obsidian
     helixnotes
     bottom
-    adguardian
     adwaita-fonts
     mcp-nixos
   ];

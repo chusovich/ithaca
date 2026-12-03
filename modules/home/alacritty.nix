@@ -2,7 +2,8 @@
   programs.alacritty = {
     enable = true;
 
-    theme = "andromeda";
+    # theme = "andromeda";
+    theme = "tokyo_night";
 
     settings = {
       font = {
