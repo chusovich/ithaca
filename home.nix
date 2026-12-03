@@ -36,7 +36,6 @@
     helixnotes
     bottom
     adwaita-fonts
-    jetbrains-mono
     mcp-nixos
   ];
 
