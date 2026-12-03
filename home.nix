@@ -35,7 +35,7 @@
     obsidian
     helixnotes
     bottom
-    adwaita-fonts
+    nerd-fonts.jetbrains-mono
     mcp-nixos
   ];
 

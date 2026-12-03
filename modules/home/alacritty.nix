@@ -7,7 +7,7 @@
 
     settings = {
       font = {
-        normal.family = "Adwaita Mono";
+        normal.family = "JetBrainsMono Nerd Font";
         size = 11;
       };
 
