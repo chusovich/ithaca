@@ -13,7 +13,7 @@
 
       window = {
         padding = { x = 10; y = 10; };
-        decorations = "Full";
+        decorations = "None";
       };
 
       scrolling.history = 10000;
