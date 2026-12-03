@@ -7,6 +7,7 @@
     # or inputs.zen-browser.homeModules.twilight-official
     ./modules/home/helixnotes.nix
     ./modules/home/alacritty.nix
+    ./modules/home/starship.nix
     ./modules/home/opencode.nix
     ./modules/home/helix.nix
     ./modules/home/yazi.nix
@@ -35,6 +36,7 @@
     helixnotes
     bottom
     adwaita-fonts
+    jetbrains-mono
     mcp-nixos
   ];
 
