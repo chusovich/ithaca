@@ -6,5 +6,6 @@
     ./plymouth
     ./users.nix
     ./home-manager.nix
+    ./bootvine.nix
   ];
 }
