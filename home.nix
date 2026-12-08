@@ -24,15 +24,11 @@
   home.homeDirectory = "/home/calebh";
 
   home.packages = with pkgs; [
-    firefox
     git
     gh
     just
     vscodium
     chromium
-    freecad
-    kicad
-    obsidian
     helixnotes
     bottom
     nerd-fonts.jetbrains-mono

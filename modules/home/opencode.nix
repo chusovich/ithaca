@@ -13,8 +13,8 @@
     };
 
     settings.agents = {
-      plan.color = "#00e8c6";
-      build.color = "#ee5d43";
+      # plan.color = "#00e8c6";
+      # build.color = "#ee5d43";
     };
   };
 
