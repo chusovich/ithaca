@@ -1,5 +1,0 @@
-{ ... }:
-
-{
-  services.bootvine.enable = true;
-}
