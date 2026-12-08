@@ -19,13 +19,21 @@
   programs.zen-browser.enable = true;
   programs.bash.enable = true;
 
+  programs.git = {
+    enable = true;
+    settings.user = {
+      name = "Caleb Husovich";
+      email = "calebmhusovich@gmail.com";
+    };
+  };
+
+  programs.gh.enable = true;
+
   # Set home directory and username
   home.username = "calebh";
   home.homeDirectory = "/home/calebh";
 
   home.packages = with pkgs; [
-    git
-    gh
     just
     vscodium
     chromium
