@@ -8,13 +8,17 @@ let
       {
         path = vaultPath;
         name = "notes";
+        sync_provider = "webdav";
+        webdav_url = "https://webdav.apps.husovich.com/notes/";
+        webdav_username = "calebh";
+        sync_on_change = true;
+        sync_interval_minutes = 5;
       }
     ];
     active_vault = vaultPath;
-    theme = "system";
-    accent_color = "#0969da";
+    theme = "tokyo-night";
+    accent_color = "#7aa2f7";
     autostart = true;
-    ai_model = "";
     new_notes_in_source_mode = true;
   };
 in

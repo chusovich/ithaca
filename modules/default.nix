@@ -1,10 +1,9 @@
 {
   imports = [
     ./system.nix
-    ./ai.nix
     ./networking.nix
     ./desktop.nix
-    ./ai.nix
+    ./plymouth
     ./users.nix
     ./home-manager.nix
   ];
