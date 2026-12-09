@@ -3,6 +3,7 @@
 {
   imports = [
     ./modules/home/terminal.nix
+    ./modules/home/helix.nix
     ./modules/home/codex.nix
     ./modules/home/teams.nix
     ./modules/home/outlook.nix
@@ -28,6 +29,7 @@
 
   home.packages = with pkgs; [
     libreoffice
+    vscodium
   ];
 
   home.stateVersion = "25.05";
