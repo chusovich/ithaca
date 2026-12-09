@@ -1,16 +1,13 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
   imports = [
-    ./modules/home/alacritty.nix
+    ./modules/home/terminal.nix
+    ./modules/home/codex.nix
   ];
 
   home.username = "calebh-work";
   home.homeDirectory = "/home/calebh-work";
-
-  home.packages = with pkgs; [
-    nerd-fonts.jetbrains-mono
-  ];
 
   programs.git = {
     enable = true;
@@ -21,6 +18,8 @@
   };
 
   programs.gh.enable = true;
+
+  programs.mcp.enable = true;
 
   home.stateVersion = "25.05";
 }

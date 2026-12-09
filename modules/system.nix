@@ -23,6 +23,12 @@
   # Allow unfree packages.
   nixpkgs.config.allowUnfree = true;
 
+  environment.systemPackages = with pkgs; [
+    just
+    bottom
+    mcp-nixos
+  ];
+
   # Keep the state version from the original system configuration.
   system.stateVersion = "25.11";
 }

@@ -3,15 +3,10 @@
 {
   imports = [
     inputs.zen-browser.homeModules.beta
-    # or inputs.zen-browser.homeModules.twilight
-    # or inputs.zen-browser.homeModules.twilight-official
     ./modules/home/helixnotes.nix
-    ./modules/home/alacritty.nix
-    ./modules/home/starship.nix
+    ./modules/home/terminal.nix
     ./modules/home/opencode.nix
     ./modules/home/helix.nix
-    ./modules/home/yazi.nix
-    ./modules/home/zellij.nix
     ./modules/home/adguardian.nix
     ./modules/home/rbw.nix
   ];
@@ -27,20 +22,30 @@
     };
   };
 
-  programs.gh.enable = true;
+  programs.gh = {
+    enable = true;
+    settings = {
+      version = 1;
+      git_protocol = "https";
+      prompt = "enabled";
+      prefer_editor_prompt = "disabled";
+      aliases.co = "pr checkout";
+      clipboard = "enabled";
+      color_labels = "disabled";
+      accessible_colors = "disabled";
+      accessible_prompter = "disabled";
+      spinner = "enabled";
+    };
+  };
 
   # Set home directory and username
   home.username = "calebh";
   home.homeDirectory = "/home/calebh";
 
   home.packages = with pkgs; [
-    just
     vscodium
     chromium
     helixnotes
-    bottom
-    nerd-fonts.jetbrains-mono
-    mcp-nixos
   ];
 
   home.stateVersion = "25.05";
