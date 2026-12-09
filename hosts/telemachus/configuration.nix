@@ -10,7 +10,31 @@
 
   services.gnome.gnome-remote-desktop.enable = true;
 
-  networking.firewall.interfaces."tailscale0".allowedTCPPorts = [ 3389 ];
+  # System-mode RDP for the login screen. Credentials and TLS are set on the
+  # machine with `grdctl --system`, not in this file.
+  systemd.services.gnome-remote-desktop.wantedBy = [ "multi-user.target" ];
+
+  # GDM 51.2 checks polkit before creating the remote greeter. Allow only
+  # the system RDP daemon, and never a request to log in as a specific user.
+  security.polkit.extraConfig = ''
+    polkit.addRule(function(action, subject) {
+      if (action.id === "org.gnome.displaymanager.displayfactory.manage-user-displays" &&
+          subject.user === "gnome-remote-desktop" &&
+          subject.system_unit === "gnome-remote-desktop.service" &&
+          !action.lookup("user")) {
+        return polkit.Result.YES;
+      }
+    });
+  '';
+
+  # Work NetBird network. First connect (run once by hand, setup key kept out of git):
+  #   sudo netbird-work up --setup-key-file /var/lib/secrets/netbird-work.key
+  services.netbird.clients.work = {
+    autoStart = true;
+    port = 51820;
+  };
+
+  networking.firewall.interfaces."nb-work".allowedTCPPorts = [ 3389 ];
   
   # VMware guest integration
   virtualisation.vmware.guest.enable = true;
