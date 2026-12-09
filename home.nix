@@ -13,6 +13,7 @@
 
   programs.zen-browser.enable = true;
   programs.bash.enable = true;
+  programs.alacritty.theme = "dark_pride";
 
   programs.git = {
     enable = true;

@@ -6,9 +6,6 @@
   programs.alacritty = {
     enable = true;
 
-    theme = "andromeda";
-    # theme = "tokyo_night";
-
     settings = {
       font = {
         normal.family = "JetBrainsMono Nerd Font";
@@ -17,6 +14,7 @@
 
       window = {
         padding = { x = 10; y = 10; };
+        dimensions = { columns = 120; lines = 40; };
         decorations = "None";
       };
 

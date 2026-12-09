@@ -1,9 +1,12 @@
-{ ... }:
+{ pkgs, ... }:
 
 {
   imports = [
     ./modules/home/terminal.nix
     ./modules/home/codex.nix
+    ./modules/home/teams.nix
+    ./modules/home/outlook.nix
+    ./modules/home/slack.nix
   ];
 
   home.username = "calebh-work";
@@ -19,7 +22,13 @@
 
   programs.gh.enable = true;
 
+  programs.alacritty.theme = "oxocarbon";
+
   programs.mcp.enable = true;
+
+  home.packages = with pkgs; [
+    libreoffice
+  ];
 
   home.stateVersion = "25.05";
 }
