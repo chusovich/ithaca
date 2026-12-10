@@ -24,6 +24,7 @@
   programs.gh.enable = true;
 
   programs.alacritty.theme = "oxocarbon";
+  programs.bash.enable = true;
 
   programs.mcp.enable = true;
 
