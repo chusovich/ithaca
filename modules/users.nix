@@ -10,6 +10,6 @@
   users.users.calebh-work = {
     isNormalUser = true;
     description = "Caleb Husovich (work)";
-    extraGroups = [ "networkmanager" ];
+    extraGroups = [ "networkmanager" "netbird-work" ];
   };
 }

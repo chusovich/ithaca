@@ -1,6 +1,7 @@
 {
   imports = [
     ../../modules/default.nix
+    ../../modules/netbird.nix
     ./hardware-configuration.nix
   ];
 
