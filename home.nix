@@ -15,6 +15,10 @@
   programs.bash.enable = true;
   programs.alacritty.theme = "dark_pride";
 
+  dconf.settings."org/gnome/desktop/a11y/applications" = {
+    screen-keyboard-enabled = true;
+  };
+
   programs.git = {
     enable = true;
     settings.user = {

@@ -14,6 +14,9 @@
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
+  # Enable nix flakes and the new nix command.
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
   networking.hostName = "odysseus"; # Define your hostname.
   # networking.wireless.enable = true; # Enables wireless support via wpa_supplicant.
 
@@ -34,7 +37,9 @@
   };
 
   # Enable the GNOME Desktop Environment.
-  services.displayManager.gdm.enable = true; services.desktopManager.gnome.enable = true;
+  services.displayManager.gdm.enable = true;
+  services.desktopManager.gnome.enable = true;
+  hardware.sensor.iio.enable = true;
 
   # Configure keymap in X11
   services.xserver.xkb = { layout = "us"; variant = "";
